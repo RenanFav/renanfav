@@ -15,7 +15,6 @@ Uso básico:
 
 __version__ = "2.0.0"
 __author__ = "Equipe de Ciência de Dados - Light S.A."
-__email__ = "renan.favaro_sysmanager@light.com.br"
 
 # Exports principais
 from agent_logic import JuremaAgent, run_agent, get_agent
